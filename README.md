@@ -109,6 +109,21 @@
 - 🎓 Web & App Development, Saylani Institute (SMIT) — 2024–2025
 - 📜 Certified: Responsive Web Design & JavaScript Algorithms and Data Structures (FreeCodeCamp)
 
+--- 
+
+### 📄 Download My CV / Resume
+
+Choose the version that best fits your requirement:
+
+| CV Version | Purpose | Download |
+|------------|---------|----------|
+| **Full Stack** | Complete profile — MERN, Next.js, TypeScript, Cloud | [Download PDF](./cv/Rao_Muhammad_Shayan_Resume_FullStack%20(1).pdf) |
+| **Frontend** | React, Next.js, Tailwind, UI/UX focused | [Download PDF](./cv/Rao_Muhammad_Shayan_Resume_Frontend.pdf) |
+| **Backend** | Node.js, Express, NestJS, Databases, APIs | [Download PDF](./cv/Rao_Muhammad_Shayan_Resume_Backend%20(1).pdf) |
+| **AI** | OpenAI, LLMs, AI integration, Automation | [Download PDF](./cv/Rao_Muhammad_Shayan_Resume_AI.pdf) |
+| **Shopify** | Shopify development, E-commerce | [Download PDF](./cv/Rao_Muhammad_Shayan_Resume_Shopify.pdf) |
+| **PEAI** | AI project portfolio | [Download PDF](./cv/PEAI.pdf) |
+
 ---
 
 ### ⚡ Fun Fact
